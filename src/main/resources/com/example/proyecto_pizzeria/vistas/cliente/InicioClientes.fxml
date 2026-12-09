@@ -4,7 +4,6 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
-<?import javafx.scene.paint.*?>
 <?import javafx.scene.text.*?>
 
 <AnchorPane prefHeight="400.0" prefWidth="475.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.controllers.cliente.InicioClientesController">
@@ -18,7 +17,7 @@
       </ImageView>
       <HBox layoutX="-2.0" layoutY="158.0" prefHeight="166.0" prefWidth="475.0">
          <children>
-            <VBox prefHeight="170.0" prefWidth="170.0">
+            <VBox prefHeight="170.0" prefWidth="170.0"  onMouseClicked="#irCarta">
                <children>
                   <Label text="🍕">
                      <VBox.margin>
@@ -27,22 +26,6 @@
                      <font>
                         <Font size="30.0" />
                      </font>
-                     <textFill>
-                        <LinearGradient endX="1.0" endY="1.0">
-                           <stops>
-                              <Stop>
-                                 <color>
-                                    <Color red="0.5964912176132202" green="0.05154862627387047" blue="0.05154862627387047" />
-                                 </color>
-                              </Stop>
-                              <Stop offset="1.0">
-                                 <color>
-                                    <Color red="0.9137254953384399" green="0.843137264251709" blue="0.843137264251709" />
-                                 </color>
-                              </Stop>
-                           </stops>
-                        </LinearGradient>
-                     </textFill>
                   </Label>
                   <Label text="Nuestra carta">
                      <VBox.margin>
@@ -50,7 +33,7 @@
                      </VBox.margin>
                   </Label>
                </children></VBox>
-            <VBox prefHeight="170.0" prefWidth="170.0">
+            <VBox prefHeight="170.0" prefWidth="170.0"  onMouseClicked="#irPedidos">
                <children>
                   <Label text="🛒">
                      <VBox.margin>
@@ -59,22 +42,6 @@
                      <font>
                         <Font size="30.0" />
                      </font>
-                     <textFill>
-                        <LinearGradient endX="1.0" endY="1.0">
-                           <stops>
-                              <Stop>
-                                 <color>
-                                    <Color red="0.5964912176132202" green="0.05154862627387047" blue="0.05154862627387047" />
-                                 </color>
-                              </Stop>
-                              <Stop offset="1.0">
-                                 <color>
-                                    <Color red="0.9137254953384399" green="0.843137264251709" blue="0.843137264251709" />
-                                 </color>
-                              </Stop>
-                           </stops>
-                        </LinearGradient>
-                     </textFill>
                   </Label>
                   <Label text="Mis pedidos">
                      <VBox.margin>
@@ -83,7 +50,7 @@
                   </Label>
                </children>
             </VBox>
-            <VBox prefHeight="170.0" prefWidth="170.0">
+            <VBox prefHeight="170.0" prefWidth="170.0"  onMouseClicked="#irPerfil">
                <children>
                   <Label text="👤">
                      <VBox.margin>
@@ -92,22 +59,6 @@
                      <font>
                         <Font size="30.0" />
                      </font>
-                     <textFill>
-                        <LinearGradient endX="1.0" endY="1.0">
-                           <stops>
-                              <Stop>
-                                 <color>
-                                    <Color red="0.5964912176132202" green="0.05154862627387047" blue="0.05154862627387047" />
-                                 </color>
-                              </Stop>
-                              <Stop offset="1.0">
-                                 <color>
-                                    <Color red="0.9137254953384399" green="0.843137264251709" blue="0.843137264251709" />
-                                 </color>
-                              </Stop>
-                           </stops>
-                        </LinearGradient>
-                     </textFill>
                   </Label>
                   <Label text="Mi perfil">
                      <VBox.margin>

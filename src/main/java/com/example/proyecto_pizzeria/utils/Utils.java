@@ -18,7 +18,7 @@ import java.util.Objects;
 public class Utils {
 
     public static final String RUTA = "/com/example/proyecto_pizzeria/vistas/";
-
+    public static final String RUTA_CLIENTE = "/com/example/proyecto_pizzeria/vistas/cliente/";
 
     public static void mostrarError(String mensaje) {
         Alert alerta = new Alert(Alert.AlertType.ERROR);
