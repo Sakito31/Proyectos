@@ -30,7 +30,6 @@
 
     <HBox spacing="10" alignment="CENTER_RIGHT">
         <Button text="Cancelar" onAction="#cancelar"/>
-        <Button text="Guardar"
-                style="-fx-background-color: #8b0a0f; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        <Button text="Guardar" onAction="#guardar" style="-fx-background-color: #8b0a0f; -fx-text-fill: white; -fx-font-weight: bold;"/>
     </HBox>
 </VBox>

@@ -1,7 +1,10 @@
 package com.example.proyecto_pizzeria.controllers.propietario;
 
+import com.example.proyecto_pizzeria.services.ClienteService;
+import com.example.proyecto_pizzeria.services.PizzaService;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
+import javafx.scene.control.Alert;
 import javafx.scene.control.TextField;
 import javafx.stage.Stage;
 
@@ -23,16 +26,26 @@ public class AñadirPizzaPropietarioController {
     }
 
     @FXML
-    private void guardar(ActionEvent event) {
+    private void guardar(ActionEvent event) throws SQLException {
 
         // Recoge las credenciales escritas por el usuario
         String nombre = txtNombre.getText().trim();
-        String precio = txtPrecio.getText().trim();
+        double precio = Double.parseDouble(txtPrecio.getText());
         String descripcion = txtDescripcion.getText().trim();
         String imagen = txtImagen.getText().trim();
 
 
-        cerrar();
+        // Si ClienteService.registrarCliente devuelve true, es que el registro ha sido un éxito
+        // muestra una ventana de confirmación y cambia la vista a InicioSesion
+        if(PizzaService.añadirPizza(nombre,precio,descripcion,imagen)){
+            Alert alert = new Alert(Alert.AlertType.INFORMATION);
+            alert.setTitle("Pizza");
+            alert.setHeaderText(null);
+            alert.setContentText("Pizza añadida correctamente.");
+            alert.showAndWait();
+            cerrar();
+        }
+
     }
 
     private void cerrar() {

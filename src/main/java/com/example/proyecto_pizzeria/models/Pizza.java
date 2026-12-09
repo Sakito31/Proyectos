@@ -12,6 +12,13 @@ public class Pizza {
     public Pizza() {
     }
 
+    public Pizza(String nombre, double precio, String descripcion, String imagen) {
+        this.nombre = nombre;
+        this.precio = precio;
+        this.descripcion = descripcion;
+        this.imagen = imagen;
+    }
+
     public int getId() { return id; }
     public String getNombre() { return nombre; }
     public String getDescripcion() { return descripcion; }

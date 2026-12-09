@@ -1,5 +1,6 @@
 package com.example.proyecto_pizzeria.dao;
 
+import com.example.proyecto_pizzeria.models.Cliente;
 import com.example.proyecto_pizzeria.models.Pizza;
 import com.example.proyecto_pizzeria.utils.ConexionBD;
 import com.example.proyecto_pizzeria.utils.Utils;
@@ -38,4 +39,25 @@ public class PizzaDAO {
     public static int contarPizzas() throws SQLException {
        return BaseDAO.contar("SELECT COUNT(*) FROM pizzas");
     }
+
+    public static boolean añadirPizza(Pizza nuevapizza) throws SQLException {
+        // tipo y activo van fijos en la propia sentencia: siempre cliente y activo
+        String sql = "insert into pizzas(nombre, precio, descripcion, imagen, activa) "
+                + "values (?, ?, ?, ?,true);";
+
+        Connection con = ConexionBD.abrirConexion();
+        PreparedStatement ps = con.prepareStatement(sql);
+
+        ps.setString(1, nuevapizza.getNombre());
+        ps.setDouble(2, nuevapizza.getPrecio());
+        ps.setString(3, nuevapizza.getDescripcion());
+        ps.setString(4, nuevapizza.getImagen());
+
+        int filas = ps.executeUpdate();
+
+        ps.close();
+
+        return filas > 0;
+    }
+
 }
