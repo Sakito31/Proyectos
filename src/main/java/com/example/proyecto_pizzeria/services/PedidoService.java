@@ -14,7 +14,13 @@ public class PedidoService {
         return PedidoDAO.listarPedidos();
     }
 
+    public static List<Pedido> listarPedidosCliente() throws SQLException {
+        return PedidoDAO.listarPedidosCliente();
+    }
+
     public static int contarPedidos() throws SQLException {
         return PedidoDAO.contarPedidos();
     }
+
+
 }

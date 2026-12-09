@@ -2,6 +2,7 @@ package com.example.proyecto_pizzeria.controllers;
 
 import com.example.proyecto_pizzeria.models.Cliente;
 import com.example.proyecto_pizzeria.services.ClienteService;
+import com.example.proyecto_pizzeria.utils.Sesion;
 import com.example.proyecto_pizzeria.utils.Utils;
 import com.example.proyecto_pizzeria.utils.Validaciones;
 import javafx.event.ActionEvent;
@@ -110,6 +111,7 @@ public class InicioSesionController {
         alert.setHeaderText(null);
         alert.setContentText("Log-in correcto ¡Bienvenido!");
         alert.showAndWait();
+        Sesion.setClienteActual(cliente);
 
         // y luego cargamos el Menú adecuado
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource(rutaVista));
