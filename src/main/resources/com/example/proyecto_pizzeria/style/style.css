@@ -1,0 +1,385 @@
+/* =====================================================
+   BELLA PIZZA - estilos.css
+   Paleta: rojo oscuro (#8E0B0F / #5C0508), crema (#FBF1EC)
+   ===================================================== */
+
+.root {
+    -fx-font-family: "Segoe UI", "Roboto", "Arial";
+    -fx-font-size: 13px;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.label {
+    -fx-text-fill: #2B1B17;
+}
+
+/* ---------- MENÚ LATERAL (drawer) ---------- */
+
+.sidebar {
+    -fx-background-color: linear-gradient(to bottom, #8E0B0F, #5C0508);
+}
+
+.brand-title {
+    -fx-text-fill: white;
+    -fx-font-family: "Georgia", "Times New Roman", serif;
+    -fx-font-size: 19px;
+    -fx-font-style: italic;
+    -fx-font-weight: bold;
+}
+
+.nav-button,
+.nav-button:focused {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-background-radius: 8;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 9 12 9 12;
+    -fx-cursor: hand;
+}
+
+.nav-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* El botón que tiene el foco (el último pulsado) queda resaltado */
+.nav-button:focused {
+    -fx-background-color: rgba(255, 255, 255, 0.22);
+}
+
+.nav-button:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.30);
+}
+
+/* ---------- ZONA CENTRAL ---------- */
+
+.content-area {
+    -fx-background-color: linear-gradient(to bottom right, #FFF8F4, #FBE9E3);
+}
+
+.view-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B1B17;
+}
+
+.view-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #6F625D;
+}
+
+/* ---------- BOTONES ---------- */
+
+.button,
+.button:focused {
+    -fx-background-color: #9B0D12;
+    -fx-background-insets: 0;
+    -fx-background-radius: 6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #B3141A;
+}
+
+.button:pressed {
+    -fx-background-color: #7A0A0D;
+}
+
+/* Botón con borde (Registrarse, Cancelar) */
+.secondary-button,
+.secondary-button:focused {
+    -fx-background-color: transparent;
+    -fx-border-color: #9B0D12;
+    -fx-border-radius: 6;
+    -fx-border-width: 1.5;
+    -fx-text-fill: #9B0D12;
+}
+
+.secondary-button:hover {
+    -fx-background-color: rgba(155, 13, 18, 0.08);
+}
+
+.secondary-button:pressed {
+    -fx-background-color: rgba(155, 13, 18, 0.16);
+}
+
+/* Botón tipo enlace (Volver al login) */
+.link-button,
+.link-button:focused {
+    -fx-background-color: transparent;
+    -fx-text-fill: #9B0D12;
+    -fx-padding: 4 8 4 8;
+}
+
+.link-button:hover {
+    -fx-background-color: transparent;
+    -fx-underline: true;
+}
+
+.link-button:pressed {
+    -fx-background-color: transparent;
+}
+
+/* ---------- CAMPOS DE TEXTO ---------- */
+
+.text-field,
+.password-field {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-background-radius: 8;
+    -fx-border-color: #E4D3CA;
+    -fx-border-radius: 8;
+    -fx-padding: 8 12 8 12;
+    -fx-text-fill: #2B1B17;
+    -fx-prompt-text-fill: #A39791;
+}
+
+.text-field:focused,
+.password-field:focused {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-border-color: #9B0D12;
+}
+
+/* ---------- COMBOBOX ---------- */
+
+.combo-box {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-background-radius: 6;
+    -fx-border-color: #E4D3CA;
+    -fx-border-radius: 6;
+}
+
+.combo-box:focused {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-border-color: #9B0D12;
+}
+
+/* ---------- TABLEVIEW ---------- */
+
+.table-view {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-background-radius: 10;
+    -fx-border-color: #E4D3CA;
+    -fx-border-radius: 10;
+    -fx-control-inner-background: white;
+    -fx-control-inner-background-alt: #FFF9F6;
+    -fx-table-cell-border-color: #F0E4DD;
+    -fx-selection-bar: #F6DCD6;
+    -fx-selection-bar-non-focused: #F9E7E2;
+}
+
+.table-view:focused {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #F3E7E1;
+    -fx-background-radius: 10 10 0 0;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 38px;
+    -fx-border-color: transparent #E4D3CA transparent transparent;
+    -fx-border-width: 0 1 0 0;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #3B1F1B;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #2B1B17;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 0 0 0 10;
+}
+
+.table-row-cell:filled:selected .table-cell {
+    -fx-text-fill: #5C0508;
+}
+
+.table-view .placeholder .label {
+    -fx-text-fill: #9A8C86;
+}
+
+/* ---------- TARJETAS DEL INICIO ---------- */
+
+.stat-card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-alignment: CENTER;
+    -fx-effect: dropshadow(gaussian, rgba(92, 5, 8, 0.12), 10, 0, 0, 2);
+}
+
+.stat-value {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B1B17;
+    -fx-alignment: CENTER;
+}
+
+.stat-label {
+    -fx-text-fill: #6F625D;
+    -fx-alignment: CENTER;
+}
+
+.welcome-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B1B17;
+}
+
+/* ---------- LOGIN Y REGISTRO ---------- */
+
+.auth-root {
+    -fx-background-color: linear-gradient(to bottom right, #FFFAF7, #FBE6DF);
+}
+
+.auth-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B1B17;
+}
+
+.auth-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #6F625D;
+}
+
+/* ---------- ALERT (confirmar compra) ---------- */
+
+.dialog-pane {
+    -fx-background-color: white;
+}
+
+.dialog-pane:header .header-panel {
+    -fx-background-color: #F3E7E1;
+}
+
+.dialog-pane:header .header-panel .label {
+    -fx-text-fill: #5C0508;
+    -fx-font-weight: bold;
+}
+
+.stat-icon {
+    -fx-font-size: 28px;
+    -fx-text-fill: #9B0D12;
+}
+
+.store-icon {
+    -fx-font-size: 38px;
+    -fx-text-fill: #9B0D12;
+}
+
+
+/* ---------- BARRA SUPERIOR Y BOTÓN HAMBURGUESA ---------- */
+
+.top-bar {
+    -fx-background-color: #8E0B0F;
+}
+
+.burger-button,
+.burger-button:focused {
+    -fx-background-color: transparent;
+    -fx-background-radius: 8;
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-padding: 2 10 2 10;
+    -fx-cursor: hand;
+}
+
+.burger-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.18);
+}
+
+.burger-button:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.28);
+}
+
+/* Fondo general de la ventana de registro (crema cálido suave) */
+.registro-root {
+    -fx-background-color: #FDF7F4;
+}
+
+/* VBox opaco en la misma gama cálida crema/marfil */
+#fondo {
+    -fx-background-color: #F7ECE6;
+    -fx-opacity: 1.0;
+    -fx-background-radius: 12;
+    -fx-border-color: #E2C8BC;
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+}
+
+/* Títulos */
+.registro-titulo {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B1A16;
+}
+
+.registro-subtitulo {
+    -fx-font-size: 11px;
+    -fx-text-fill: #6E534B;
+}
+
+/* Campos de texto y contraseña */
+.registro-root .text-field,
+.registro-root .password-field {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #2B1A16;
+    -fx-prompt-text-fill: #9E8A84;
+    -fx-background-radius: 8;
+    -fx-border-color: #DFC7BD;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 4 8 4 8;
+}
+
+.registro-root .text-field:focused,
+.registro-root .password-field:focused {
+    -fx-border-color: #8B0000;
+}
+
+/* Botón principal granate */
+.btn-granate {
+    -fx-background-color: #8B0000;
+    -fx-text-fill: #FDF7F4;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-granate:hover {
+    -fx-background-color: #A30000;
+}
+
+/* Botón secundario bordeado en granate */
+.btn-secundario {
+    -fx-background-color: #E6C79C;
+    -fx-text-fill: #8B0000;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-border-color: #8B0000;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-cursor: hand;
+}
+
+.btn-secundario:hover {
+    -fx-background-color: #F4E6E0;
+}
+

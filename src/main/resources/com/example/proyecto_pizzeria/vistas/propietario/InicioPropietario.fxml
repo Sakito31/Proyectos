@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="475.0" stylesheets="@../../style/style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.controllers.propietario.InicioPropietarioController">
+    <children>
+        <VBox spacing="18.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <children>
+
+                <!-- Cabecera: título, subtítulo e icono de la tienda -->
+                <HBox alignment="CENTER_LEFT">
+                    <children>
+                        <VBox spacing="2.0">
+                            <children>
+                                <Label styleClass="welcome-title" text="Bienvenido, Propietario" />
+                                <Label styleClass="view-subtitle" text="Gestiona tu pizzería desde aquí" />
+                            </children>
+                        </VBox>
+                        <Region HBox.hgrow="ALWAYS" />
+                        <Label styleClass="store-icon" text="🏪" />
+                    </children>
+                </HBox>
+
+                <!-- Fila de las 4 tarjetas -->
+                <HBox spacing="10.0">
+                    <children>
+                        <VBox maxWidth="100.0" prefHeight="130.0" spacing="4.0" styleClass="stat-card" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="stat-icon" text="🍕" />
+                                <Label fx:id="lblPizzas" styleClass="stat-value" text="12" />
+                                <Label styleClass="stat-label" text="Pizzas" />
+                            </children>
+                     <HBox.margin>
+                        <Insets />
+                     </HBox.margin>
+                        </VBox>
+                        <VBox maxWidth="100.0" prefHeight="130.0" spacing="4.0" styleClass="stat-card" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="stat-icon" text="👥" />
+                                <Label fx:id="lblClientes" styleClass="stat-value" text="48" />
+                                <Label styleClass="stat-label" text="Clientes" />
+                            </children>
+                        </VBox>
+                        <VBox maxWidth="100.0" prefHeight="130.0" spacing="4.0" styleClass="stat-card" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="stat-icon" text="🛒" />
+                                <Label fx:id="lblPedidos" styleClass="stat-value" text="25" />
+                                <Label styleClass="stat-label" text="Pedidos" />
+                            </children>
+                        </VBox>
+                        <VBox maxWidth="100.0" prefHeight="130.0" spacing="4.0" styleClass="stat-card" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="stat-icon" text="💰" />
+                                <Label styleClass="stat-value" text="1.250 €" />
+                                <Label styleClass="stat-label" text="Disponible" />
+                            </children>
+                        </VBox>
+                    </children>
+               <VBox.margin>
+                  <Insets left="25.0" />
+               </VBox.margin>
+                </HBox>
+
+                <!-- Banner inferior -->
+                <ImageView fitHeight="185.0" fitWidth="475.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../images/banner-bella-pizza.png"  />
+               </image></ImageView>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

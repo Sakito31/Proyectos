@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="475.0" stylesheets="@../../style/style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.controllers.propietario.PedidosPropietarioController">
+   <children>
+      <TableView fx:id="tablaPedidos" layoutY="70.0" prefHeight="270.0" prefWidth="475.0">
+        <columns>
+          <TableColumn fx:id="colCliente" prefWidth="95.00000250339508" text="Cliente" />
+          <TableColumn fx:id="colFecha" prefWidth="105.3333511352539" text="Fecha" />
+            <TableColumn fx:id="colPizzas" prefWidth="87.33332824707031" text="Pizzas" />
+            <TableColumn fx:id="colEstado" prefWidth="106.66668701171875" text="Estado" />
+            <TableColumn prefWidth="82.0" text="Acciones" />
+        </columns>
+      </TableView>
+      <Label layoutX="14.0" layoutY="35.0" styleClass="welcome-title" text="Pedidos" />
+   </children>
+</AnchorPane>

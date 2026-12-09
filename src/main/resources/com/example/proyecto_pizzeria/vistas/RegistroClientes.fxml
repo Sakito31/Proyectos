@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="342.0" prefWidth="480.0" styleClass="registro-root" stylesheets="@../style/style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.controllers.RegistroClientesController">
+   <children>
+      <VBox fx:id="fondo" layoutX="97.0" prefHeight="344.0" prefWidth="278.0" />
+      <ImageView fitHeight="90.0" fitWidth="92.0" pickOnBounds="true" preserveRatio="true" />
+      <Label layoutX="207.0" layoutY="14.0" styleClass="registro-titulo" text="REGISTRO" />
+      <Label layoutX="165.0" layoutY="31.0" styleClass="registro-subtitulo" text="Crea tú cuenta de cliente" />
+      <TextField fx:id="txtNombre" layoutX="154.0" layoutY="48.0" promptText="Nombre y apellidos" />
+      <TextField fx:id="txtUsuario" layoutX="154.0" layoutY="90.0" promptText="Usuario" />
+      <TextField fx:id="txtEmail" layoutX="154.0" layoutY="135.0" promptText="Correo electrónico" />
+      <PasswordField fx:id="txtPassword" layoutX="154.0" layoutY="178.0" promptText="Contraseña" />
+      <PasswordField fx:id="txtConfirmarPassword" layoutX="154.0" layoutY="221.0" promptText="Confirmar contraseña" />
+      <Button fx:id="btnRegistrarse" layoutX="165.0" layoutY="265.0" mnemonicParsing="false" onAction="#onEscribir" prefHeight="25.0" prefWidth="149.0" styleClass="btn-granate" text="Registrarse" />
+      <Button fx:id="btnVolver" layoutX="179.0" layoutY="307.0" mnemonicParsing="false" onAction="#irInicio" styleClass="btn-secundario" text="Volver al login" />
+   </children>
+</AnchorPane>

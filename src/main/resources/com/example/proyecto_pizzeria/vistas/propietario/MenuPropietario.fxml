@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane fx:id="mainBorderPane" prefHeight="400.0" prefWidth="525.0" stylesheets="@../../style/style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.controllers.propietario.MenuPropietarioController">
+
+    <!-- BARRA SUPERIOR con el botón hamburguesa (siempre visible) -->
+    <top>
+        <HBox alignment="CENTER_LEFT" styleClass="top-bar">
+            <padding>
+                <Insets bottom="6.0" left="10.0" right="10.0" top="6.0" />
+            </padding>
+            <children>
+                <Button mnemonicParsing="false" onAction="#mostrarDrawer" styleClass="burger-button" text="☰" />
+            </children>
+        </HBox>
+    </top>
+
+    <!-- CENTRO: dos capas apiladas (contenido abajo, drawer encima) -->
+    <center>
+        <StackPane>
+            <children>
+
+                <!-- Capa 1: las vistas. Ocupa todo el espacio y NO cambia de tamaño -->
+                <StackPane fx:id="contentArea" onMouseClicked="#cerrarDrawer" prefHeight="404.0" prefWidth="483.0" styleClass="content-area">
+                    <padding>
+                        <Insets bottom="25.0" left="30.0" right="30.0" top="25.0" />
+                    </padding>
+                </StackPane>
+
+                <!-- Capa 2: el drawer, pegado a la izquierda y flotando encima -->
+                <VBox fx:id="drawer" maxWidth="180.0" prefHeight="362.0" prefWidth="180.0" spacing="8.0" styleClass="sidebar" StackPane.alignment="CENTER_LEFT">
+                    <padding>
+                        <Insets bottom="20.0" left="15.0" right="15.0" top="20.0" />
+                    </padding>
+
+                    <Button fx:id="btnInicio" maxWidth="Infinity" onAction="#irInicio" styleClass="nav-button" text="🏠  Inicio" />
+                    <Button fx:id="btnCarta" maxWidth="Infinity" onAction="#irCarta" styleClass="nav-button" text="🍕  Carta" />
+                    <Button fx:id="btnClientes" maxWidth="Infinity" onAction="#irClientes" styleClass="nav-button" text="👥  Clientes" />
+                    <Button fx:id="btnTopClientes" maxWidth="Infinity" onAction="#irTopClientes" styleClass="nav-button" text="🛒  Top clientes" />
+                    <Button fx:id="btnPedidos" maxWidth="Infinity" onAction="#irPedidos" styleClass="nav-button" text="📦  Pedidos" />
+
+                    <Button fx:id="btnSalir" maxWidth="Infinity" onAction="#cerrarSesion" styleClass="nav-button" text="🚪  Cerrar sesión">
+                        <VBox.margin>
+                            <Insets top="60.0" />
+                        </VBox.margin>
+                    </Button>
+                </VBox>
+
+            </children>
+        </StackPane>
+    </center>
+
+</BorderPane>
